@@ -86,7 +86,7 @@ header {
                     margin-top: 5%;
                     
                     background-color: rgb(53, 54, 53);
-                    box-shadow: 0 5px 12px rgba(8, 8, 8, 0.2);
+                    animation: gameing 7s linear infinite;
                   padding: 10px;
         border-color: #545962;
                     border-radius: 20px;
@@ -96,6 +96,16 @@ header {
                         transform: scale(1.0);
                             transition: transform 0.3s
             }
+@keyframes gameing{
+  0%, 100% { box-shadow: 0 0 25px red; }      
+    14.28%   { box-shadow: 0 0 25px orange; }   
+    28.57%   { box-shadow: 0 0 25px yellow; }   
+    42.85%   { box-shadow: 0 0 25px lime; }     
+    57.14%   { box-shadow: 0 0 25px cyan; }     
+    71.42%   { box-shadow: 0 0 25px blue; }     
+    85.71%   { box-shadow: 0 0 25px violet; }   
+
+}
 .snsz:hover{
  
         border-color: #60666e;
