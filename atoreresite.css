@@ -97,13 +97,13 @@ header {
                             transition: transform 0.3s
             }
 @keyframes gameing{
-  0%, 100% { box-shadow: 0 5px 12px red; }      
-    14.28%   { box-shadow: 0 5px 12px orange; }   
-    28.57%   { box-shadow: 0 5px 12px yellow; }   
-    42.85%   { box-shadow: 0 5px 12px lime; }     
-    57.14%   { box-shadow: 0 5px 12px cyan; }     
-    71.42%   { box-shadow: 0 5px 12px blue; }     
-    85.71%   { box-shadow: 0 5px 12px violet; }   
+  0%, 100% { box-shadow: 0 0px 20px red; }      
+    14.28%   { box-shadow: 0 0px 20px orange; }   
+    28.57%   { box-shadow: 0 0px 20px yellow; }   
+    42.85%   { box-shadow: 0 0px 20px lime; }     
+    57.14%   { box-shadow: 0 0px 20px cyan; }     
+    71.42%   { box-shadow: 0 0px 20px blue; }     
+    85.71%   { box-shadow: 0 0px 20px violet; }   
 
 }
 .snsz:hover{
