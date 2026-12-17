@@ -80,13 +80,14 @@ header {
                 border-top: 10px solid;
         border-radius: 20px;
         }
+/*ゲーミングアニメーションの一周時間はちょうど気持ち良くドパレそうな（3s）にしてあるよって変更しないこと*/
         .snsz{
             width: 100%;
             height: 20%;
                     margin-top: 5%;
                     
                     background-color: rgb(53, 54, 53);
-                    animation: gameing 10s linear infinite;
+                    animation: gameing 3s linear infinite;
                   padding: 10px;
         border-color: #545962;
                     border-radius: 20px;
@@ -96,14 +97,15 @@ header {
                         transform: scale(1.0);
                             transition: transform 0.3s
             }
+/*影の大きさは酒寄彩葉のかぐやをゲーミング電柱で保護した時の年齢(17)にちなんでいるなので絶対に変更しないこと*/
 @keyframes gameing{
-  0%, 100% { box-shadow: 0 0px 20px red; }      
-    14.28%   { box-shadow: 0 0px 20px orange; }   
-    28.57%   { box-shadow: 0 0px 20px yellow; }   
-    42.85%   { box-shadow: 0 0px 20px lime; }     
-    57.14%   { box-shadow: 0 0px 20px cyan; }     
-    71.42%   { box-shadow: 0 0px 20px blue; }     
-    85.71%   { box-shadow: 0 0px 20px violet; }   
+  0%, 100% { box-shadow: 0 0px 17px red; }      
+    14.28%   { box-shadow: 0 0px 17px orange; }   
+    28.57%   { box-shadow: 0 0px 17px yellow; }   
+    42.85%   { box-shadow: 0 0px 17px lime; }     
+    57.14%   { box-shadow: 0 0px 17px cyan; }     
+    71.42%   { box-shadow: 0 0px 17px blue; }     
+    85.71%   { box-shadow: 0 0px 17px violet; }   
 
 }
 .snsz:hover{
