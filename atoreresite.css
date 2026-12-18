@@ -296,7 +296,7 @@ preview {
     z-index: 9999;
     /* 他の要素より前面に表示 */
 }
-@keyframes gameing{
+@keyframes gameing2{
   0%, 100% { box-shadow: 0 0px 17px red; }      
     14.28%   { box-shadow: 0 0px 17px orange; }   
     28.57%   { box-shadow: 0 0px 17px yellow; }   
@@ -324,11 +324,6 @@ preview {
 
 
 
-    #global-nav {
-        box-shadow: 0 5px 12px rgba(8, 8, 8, 0.2);
-        /*影はここ*/
-
-    }
 
     #global-nav .inner {
         max-width: 100%;
