@@ -307,11 +307,7 @@ preview {
 
 }
 @media and (max-width: 960px) {
-#global-nav {
-    box-shadow: 0 5px 12px rgba(8, 8, 8, 0.2);
-    /*影はここ*/
 
-}
 
 #global-nav .inner {
     max-width: 100%;
@@ -325,12 +321,7 @@ preview {
 
 
 
-    #global-nav .inner {
-        max-width: 100%;
-        margin: 0 auto;
-        padding: 10px 0;
-        /* 上下のパディングを調整 */
-    }
+
 }
 
 .global-list {
