@@ -290,11 +290,21 @@ preview {
     left: 0;
     width: 100%;
     /* 幅を100%に設定 */
-    background-color: rgba(30, 215, 96, 0.5);
+    animation: gameing 3s linear infinite;
     backdrop-filter: blur(10px);
     /* 背景色 */
     z-index: 9999;
     /* 他の要素より前面に表示 */
+}
+@keyframes gameing{
+  0%, 100% { box-shadow: 0 0px 17px red; }      
+    14.28%   { box-shadow: 0 0px 17px orange; }   
+    28.57%   { box-shadow: 0 0px 17px yellow; }   
+    42.85%   { box-shadow: 0 0px 17px lime; }     
+    57.14%   { box-shadow: 0 0px 17px cyan; }     
+    71.42%   { box-shadow: 0 0px 17px blue; }     
+    85.71%   { box-shadow: 0 0px 17px violet; }   
+
 }
 @media and (max-width: 960px) {
 #global-nav {
@@ -312,20 +322,7 @@ preview {
 }
 
 
-    #global-nav {
-        position: fixed;
-        /* 固定表示 */
-        top: 0;
-        /* 上部に配置 */
-        left: 0;
-        width: 100%;
-        /* 幅を100%に設定 */
-        background-color: rgba(30, 215, 96, 0.5);
-        backdrop-filter: blur(10px);
-        /* 背景色 */
-        z-index: 9999;
-        /* 他の要素より前面に表示 */
-    }
+
 
     #global-nav {
         box-shadow: 0 5px 12px rgba(8, 8, 8, 0.2);
