@@ -33,13 +33,24 @@ iframe {
     top: 0;
     left: 0;
     width: 100%;
-    background: rgba(30, 215, 96, 0.50);
+    background: rgba(30, 215, 96, 0.50)
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    box-shadow: 0 5px 12px rgba(8, 8, 8, 0.2);
     z-index: 9999;
 }
+/*
+元の色
+background: rgba(30, 215, 96, 0.50)*/
+@keyframes gameing{
+  0%, 100% { background: 0 0px 17px red; }      
+    14.28%   { background: 0 0px 17px orange; }   
+    28.57%   { background: 0 0px 17px yellow; }   
+    42.85%   { background: 0 0px 17px lime; }     
+    57.14%   { background: 0 0px 17px cyan; }     
+    71.42%   { background: 0 0px 17px blue; }     
+    85.71%   { background: 0 0px 17px violet; }   
 
+}
 #global-nav .inner {
     width: 100%;
     max-width: 100%;
