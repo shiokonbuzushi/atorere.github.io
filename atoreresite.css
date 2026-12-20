@@ -133,6 +133,17 @@ header {
     height: 170px;
     width: 180px;
 }
+.snsz img.youtube2 {
+    position: absolute;
+    /* 絶対位置指定 */
+    top: 35px;
+    /* 矢印の位置に合わせて調整 */
+    left: 55px;
+    /* 矢印の位置に合わせて調整 */
+
+    border-radius: 22px;
+    width: 180px;
+}
        .snsz h3{
 
         color: #ffffff;
