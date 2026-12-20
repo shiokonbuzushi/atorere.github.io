@@ -565,8 +565,8 @@ background: rgba(30, 215, 96, 0.50)*/
         content: "";
         position: absolute;
         inset: 0;
-        backdrop-filter: blur(16px);
-        -webkit-backdrop-filter: blur(16px);
+        backdrop-filter: blur(17px);
+        -webkit-backdrop-filter: blur(17px);
         pointer-events: none;
         z-index: 0;
     }
@@ -583,7 +583,7 @@ background: rgba(30, 215, 96, 0.50)*/
     }
 
     #global-nav .global-list {
-        backdrop-filter: blur(16px);
-        -webkit-backdrop-filter: blur(16px);
+        backdrop-filter: blur(17px);
+        -webkit-backdrop-filter: blur(17px);
     }
 }
