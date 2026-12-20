@@ -177,24 +177,23 @@ header {
 
     color: #ffffff;
     font-size: 40px;
-    font-family: "hiragino-kaku-gothic-pron", sans-serif;
-    font-weight: 600;
-    font-style: normal;
     font-family: "Roboto", serif;
-    font-weight: 500;
-    font-style: normal;
+        font-weight: 500;
+        font-style: normal;
+        font-family: "hiragino-kaku-gothic-pron", sans-serif;
+        font-weight: 600;
+        font-style: normal;
 }
 
 .snsz h4 {
     color: #ffffff;
     font-size: 30px;
-
-    font-family: "hiragino-kaku-gothic-pron", sans-serif;
-    font-weight: 600;
-    font-style: normal;
     font-family: "Roboto", serif;
-    font-weight: 500;
-    font-style: normal;
+        font-weight: 500;
+        font-style: normal;
+        font-family: "hiragino-kaku-gothic-pron", sans-serif;
+        font-weight: 600;
+        font-style: normal;
 }
 
 .snsz p {
