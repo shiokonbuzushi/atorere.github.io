@@ -128,7 +128,8 @@ header {
     left: 55px;
     /* 矢印の位置に合わせて調整 */
    
-    border-radius: 16px;
+    border-radius: 22.2%;
+        corner-shape: squircle
     height: 170px;
     width: 180px;
 }
@@ -824,7 +825,8 @@ font-family: "hiragino-kaku-gothic-pron", sans-serif;
         max-width: 230px;
         height: auto;
         margin: 0 auto 12px;
-        border-radius: 16px;
+    border-radius: 22.2%;
+        corner-shape: squircle
     }
 
     .snsz h3 {
