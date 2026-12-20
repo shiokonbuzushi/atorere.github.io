@@ -33,7 +33,7 @@ iframe {
     top: 0;
     left: 0;
     width: 100%;
-    background: rgba(255, 255, 255, 0.5)
+    background: linear-gradient(90deg, rgba(30, 215, 96, 0.5)0%, rgba(53, 54, 53, 0.78)50%);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     z-index: 9999;
@@ -131,11 +131,13 @@ background: rgba(30, 215, 96, 0.50)*/
 @media screen and (max-width: 1100px) {
     #global-nav .inner {
         max-width: 100%;
+        
         gap: 14px;
     }
 
     #global-nav .global-list li {
         margin-left: 18px;
+
     }
 
     #global-nav .global-list a,
